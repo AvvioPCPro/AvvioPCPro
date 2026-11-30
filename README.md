@@ -21,6 +21,16 @@ Il sistema ha tre parti:
 
 <!-- AVVIOPC_NEWS_START -->
 
+**30/11/2026**
+- Il PC non va più in sospensione durante l'installazione dei programmi; se Windows è occupato con un'altra installazione, aspetta e riprova invece di dare errore 1618.
+- Programmi installati in modo silenzioso: niente più richieste di chiudere applicazioni (es. Samsung).
+- Rimozione automatica di McAfee: riconosce le versioni nuove del programma di disinstallazione, quindi MCPR serve molto più di rado. A fine lavoro il collegamento "Rimozione McAfee" sparisce dal desktop.
+- Account Microsoft: riconosce la nuova finestra "Con la password personale" di Windows.
+- Riscatto di Office: sceglie da solo "Usa la password". Se Microsoft chiede un codice via email al cliente, la console lo dice e Office va riscattato a mano.
+- Sfondo del desktop corretto fin dal primo accesso e non diventa più nero a fine lavoro.
+- Luminosità al massimo già all'avvio.
+- Console più pulita: niente più scritta ripetuta sul servizio dell'ora, righe fino al bordo della finestra.
+
 **25/11/2026**
 - Fase 3: la ricerca della rete Wi-Fi viene ripetuta per 45 secondi (prima era una sola e, se non trovava la rete, la fase 3 proseguiva senza internet).
 - Account Microsoft con passkey: lo script sceglie da solo l'accesso con password. Il suo log ora resta nella cartella dei log e arriva su Drive.
@@ -90,7 +100,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">AutoHotkey</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v2.0.32</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v2.0.33</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Firefox</td>
@@ -110,7 +120,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Microsoft WebView2 Runtime</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">vThu19Nov2026212139GMT</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">vWed25Nov2026212107GMT</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Norton Removal Tool</td>
@@ -126,7 +136,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">PDF24</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v11.35.0</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v11.36.1</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Unieuro Everyday Digital</td>
@@ -138,7 +148,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
   </tbody>
 </table>
-<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 10:16 del 25/11/2026</em></p>
+<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 11:37 del 30/11/2026</em></p>
 </div>
 
 <!-- AVVIOPC_VERSIONS_END -->
