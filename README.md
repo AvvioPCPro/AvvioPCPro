@@ -21,6 +21,16 @@ Il sistema ha tre parti:
 
 <!-- AVVIOPC_NEWS_START -->
 
+**06/12/2026**
+- McAfee: riconosciuta la nuova finestra di disinstallazione che parte già con la barra di avanzamento: AvvioPC aspetta la fine invece di aprire MCPR con il captcha.
+- Account Microsoft: se dopo l'email la pagina resta ferma, AvvioPC controlla l'indirizzo, lo riscrive se serve e preme di nuovo Avanti.
+- Office: tolto il riscatto automatico dal sito Microsoft (non è mai riuscito sui PC del negozio). A fine lavoro il riepilogo ricorda di inserire il codice in Word con "Ho un codice Product Key"; la finestra di Office con questo link non viene più nascosta. Il pacchetto è più leggero di circa 48 MB.
+- Collegamento Rimozione McAfee/Norton: tolto dal desktop appena la rimozione è riuscita, prima del riavvio (non lascia più un buco tra le icone).
+- Account Microsoft: la password viene scritta solo nel campo giusto e lo script controlla che Windows abbia davvero aggiunto l'account; prima poteva dichiarare riuscito un inserimento non avvenuto.
+- Account Microsoft: se il menu Start o la Ricerca si aprono sopra la finestra di accesso, AvvioPC li chiude e scrive l'email solo quando il campo ha davvero il cursore (prima l'email poteva finire nella ricerca di Windows).
+- Account Microsoft: se la finestra di accesso di Windows resta vuota per 30 secondi, AvvioPC la chiude e la riapre una volta.
+- Password dell'account Microsoft del cliente: per sicurezza viene cancellata dal database 30 giorni dopo la registrazione (il resto dei dati resta 2 anni). Se un PC torna in negozio per un ripristino dopo 30 giorni, la web app avvisa quando premi "Prepara ripristino" e il PC si ferma con una schermata rossa: scrivi la password del cliente (è sul foglio AvvioPC consegnato con il PC) oppure prosegui con il solo account locale; in quel caso Norton e McAfee non vengono installati.
+
 **30/11/2026**
 - Il PC non va più in sospensione durante l'installazione dei programmi; se Windows è occupato con un'altra installazione, aspetta e riprova invece di dare errore 1618.
 - Programmi installati in modo silenzioso: niente più richieste di chiudere applicazioni (es. Samsung).
@@ -58,7 +68,7 @@ Si apre dal browser dello smartphone (Android o iPhone) e si può aggiungere all
 - **Account Microsoft:** la web app propone indirizzo e password per il nuovo account. Microsoft manda un PIN di verifica all'email del cliente: per questo il cliente deve essere presente.
 - **Seriale abilitato:** dopo la registrazione il seriale resta abilitato per 24 ore. In questo tempo la chiavetta può scaricare i dati di quel PC.
 
-I dati restano salvati. Se un PC torna in negozio per un problema o per un ripristino, la chiavetta lo riconosce dal seriale e lo rifà da capo.
+I dati restano salvati per 2 anni. La password dell'account Microsoft del cliente invece si cancella dopo 30 giorni: da quel momento resta solo sul foglio di riepilogo consegnato al cliente. Se un PC torna in negozio per un problema o per un ripristino, si preme "Prepara ripristino" nella web app e la chiavetta lo rifà da capo. Dopo i 30 giorni la web app avvisa che la password non c'è più e il PC si ferma con una schermata rossa: si scrive la password che il cliente ha sul foglio, oppure si prosegue con il solo account locale. In quel caso Norton e McAfee non vengono installati, perché si attivano sull'account Microsoft.
 
 ## 2. La chiavetta USB
 
@@ -96,7 +106,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Acrobat Reader</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v26.003.22110</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v26.003.22182</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">AutoHotkey</td>
@@ -104,11 +114,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Firefox</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v161.0</td>
-    </tr>
-    <tr>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Google Chrome</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v159.0.8154.34</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v161.0.1</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">LibreOffice</td>
@@ -120,7 +126,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Microsoft WebView2 Runtime</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">vWed25Nov2026212107GMT</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">vThu03Dec2026213311GMT</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Norton Removal Tool</td>
@@ -131,24 +137,12 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v8.9.9.1</td>
     </tr>
     <tr>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Paint.Net</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v5.2</td>
-    </tr>
-    <tr>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">PDF24</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v11.36.1</td>
-    </tr>
-    <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Unieuro Everyday Digital</td>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">Ultima release CDN</td>
     </tr>
-    <tr>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">VLC</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v3.0.24</td>
-    </tr>
   </tbody>
 </table>
-<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 11:37 del 30/11/2026</em></p>
+<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 12:15 del 06/12/2026</em></p>
 </div>
 
 <!-- AVVIOPC_VERSIONS_END -->
