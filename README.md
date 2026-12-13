@@ -21,6 +21,9 @@ Il sistema ha tre parti:
 
 <!-- AVVIOPC_NEWS_START -->
 
+**13/12/2026**
+- Correzioni e miglioramenti degli script di installazione
+
 **09/12/2026**
 - Password dell'account Microsoft: se Microsoft non la accetta, AvvioPC non la riprova da solo (ritentare può bloccare l'account) e mostra di nuovo la schermata rossa con l'avviso "Microsoft non accetta questa password": la riscrivi controllandola sul foglio, fino a 3 volte, poi resta il solo account locale. Vale anche per la password salvata nel database, per esempio se il cliente l'ha cambiata.
 
@@ -49,14 +52,6 @@ Il sistema ha tre parti:
 - Account Microsoft con passkey: lo script sceglie da solo l'accesso con password. Il suo log ora resta nella cartella dei log e arriva su Drive.
 - Corretto il messaggio "CONSEGNA ANCORA SOSPESA" che ricompariva a ogni accesso anche senza antivirus dimostrativo installato, quando la consegna era stata sospesa per l'account Microsoft.
 - Importante: con gli ultimi aggiornamenti di Microsoft Defender la fase 3 veniva bloccata appena partita (falso allarme "Trojan LummaStealzer"), quindi niente account, Office e antivirus. Corretto: le esclusioni di Defender ora le aggiunge uno script separato.
-
-**22/11/2026**
-- Wi-Fi corretto sui PC ARM: la rete viene trovata già prima del primo accesso, senza passaggi manuali
-- Antivirus dimostrativo: se la rimozione automatica fallisce, MCPR si apre guidato fino al captcha e il PC non viene dato per pronto finché non è rimosso
-- Firewall riaperto e controllato a inizio fase 3, con verifica della navigazione
-- Consegna sospesa (finestra rossa) se qualcosa non è a posto, con pulizia finale automatica al riavvio
-- Console più ordinata: niente titolo doppio, dimensione adatta allo schermo
-- Log salvati in automatico (senza dati personali) per l'analisi dei problemi
 
 <!-- AVVIOPC_NEWS_END -->
 
@@ -113,7 +108,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">AutoHotkey</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v2.0.33</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v2.0.34</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Firefox</td>
@@ -121,7 +116,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Google Chrome</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v159.0.8154.59</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v160.0.8195.19</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">LibreOffice</td>
@@ -133,7 +128,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Microsoft WebView2 Runtime</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">vThu03Dec2026213311GMT</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">vThu10Dec2026223956GMT</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Norton Removal Tool</td>
@@ -161,7 +156,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
   </tbody>
 </table>
-<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 14:05 del 09/12/2026</em></p>
+<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 07:21 del 13/12/2026</em></p>
 </div>
 
 <!-- AVVIOPC_VERSIONS_END -->
