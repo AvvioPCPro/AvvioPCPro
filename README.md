@@ -21,6 +21,9 @@ Il sistema ha tre parti:
 
 <!-- AVVIOPC_NEWS_START -->
 
+**18/12/2026**
+- Nuovo indirizzo per gli aggiornamenti della chiavetta
+
 **13/12/2026**
 - Correzioni e miglioramenti degli script di installazione
 
@@ -46,12 +49,6 @@ Il sistema ha tre parti:
 - Sfondo del desktop corretto fin dal primo accesso e non diventa più nero a fine lavoro.
 - Luminosità al massimo già all'avvio.
 - Console più pulita: niente più scritta ripetuta sul servizio dell'ora, righe fino al bordo della finestra.
-
-**25/11/2026**
-- Fase 3: la ricerca della rete Wi-Fi viene ripetuta per 45 secondi (prima era una sola e, se non trovava la rete, la fase 3 proseguiva senza internet).
-- Account Microsoft con passkey: lo script sceglie da solo l'accesso con password. Il suo log ora resta nella cartella dei log e arriva su Drive.
-- Corretto il messaggio "CONSEGNA ANCORA SOSPESA" che ricompariva a ogni accesso anche senza antivirus dimostrativo installato, quando la consegna era stata sospesa per l'account Microsoft.
-- Importante: con gli ultimi aggiornamenti di Microsoft Defender la fase 3 veniva bloccata appena partita (falso allarme "Trojan LummaStealzer"), quindi niente account, Office e antivirus. Corretto: le esclusioni di Defender ora le aggiunge uno script separato.
 
 <!-- AVVIOPC_NEWS_END -->
 
@@ -128,7 +125,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Microsoft WebView2 Runtime</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">vThu10Dec2026223956GMT</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">vFri18Dec2026002944GMT</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Norton Removal Tool</td>
@@ -156,7 +153,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
   </tbody>
 </table>
-<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 23:48 del 17/12/2026</em></p>
+<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 03:02 del 18/12/2026</em></p>
 </div>
 
 <!-- AVVIOPC_VERSIONS_END -->
