@@ -112,11 +112,11 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Firefox</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v162.0</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v162.0.1</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">Google Chrome</td>
-      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v160.0.8195.19</td>
+      <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de; font-family: monospace;">v159.0.8154.113</td>
     </tr>
     <tr>
       <td align="left" style="padding: 10px 12px; border: 1px solid #d0d7de;">LibreOffice</td>
@@ -156,7 +156,7 @@ Durante il lavoro una finestra in basso a destra mostra cosa sta facendo, una ri
     </tr>
   </tbody>
 </table>
-<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 07:21 del 13/12/2026</em></p>
+<p align="center" style="font-size: 0.9em; color: #57606a; margin-top: 10px;"><em>Dati aggiornati alle 23:48 del 17/12/2026</em></p>
 </div>
 
 <!-- AVVIOPC_VERSIONS_END -->
